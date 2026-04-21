@@ -5,9 +5,9 @@ description = "II Agent sandbox runtime (ii_server + ii_agent_tools)"
 requires-python = ">=3.10"
 dependencies = [
   # ii_server deps
-  "fastmcp==2.10.6",
+  "fastmcp==3.2.0",
   "httpx>=0.28.1",
-  "python-dotenv>=1.1.0",
+  "python-dotenv>=1.2.2",
   "libtmux==0.46.2",
   "pydantic==2.11.7",
   "pymupdf>=1.25.5",
